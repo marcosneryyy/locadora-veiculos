@@ -20,6 +20,7 @@ import { Viewer3D } from "../../components/Viewer3D";
 import { Cena } from "../../components/Cena";
 import { FundoAnimado } from "../../components/FundoAnimado";
 import { Capitulo } from "../../components/Capitulo";
+import { FotoDetalhe } from "../../components/FotoDetalhe";
 import { Contador } from "../../components/Contador";
 import { Velocimetro } from "../../components/Velocimetro";
 import { Revelar } from "../../components/Revelar";
@@ -31,7 +32,7 @@ const motivoIndisponivel = {
   MANUTENCAO: "Este carro está em manutenção no momento.",
 };
 
-/** Capítulos da apresentação: cada um aproxima a "câmera" de um ponto do carro. */
+/** Capítulos da apresentação. O `foco` só é usado quando o capítulo não tem foto própria. */
 const capitulos: { chave: CapituloFicha; titulo: string; frase: string; icone: string; foco: string }[] = [
   { chave: "tecnologia", titulo: "Tecnologia", frase: "Inteligência a serviço de quem dirige.", icone: "cpu", foco: "42% 45%" },
   { chave: "design", titulo: "Design", frase: "Cada linha tem um propósito.", icone: "vector-pen", foco: "18% 55%" },
@@ -246,9 +247,9 @@ export function VeiculoDetalhe() {
                   </div>
                 </dl>
               </div>
-              <div className="motor-imagem" aria-hidden="true">
-                <span className="motor-anel" />
-                {imagem && <img src={imagem} alt="" loading="lazy" />}
+              <div className="motor-imagem">
+                <span className="motor-anel" aria-hidden="true" />
+                <FotoDetalhe foto={ficha.fotos?.motor} imagem={imagem} />
               </div>
             </div>
           </Cena>
@@ -297,6 +298,7 @@ export function VeiculoDetalhe() {
               frase={c.frase}
               icone={c.icone}
               itens={ficha[c.chave]}
+              foto={ficha.fotos?.[c.chave]}
               imagem={imagem}
               foco={c.foco}
               invertido={i % 2 === 1}

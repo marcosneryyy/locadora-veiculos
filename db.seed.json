@@ -148,7 +148,49 @@
             "titulo": "Controle PSM",
             "texto": "Estabilidade eletrônica calibrada para uso esportivo."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2025_Porsche_992_Carrera_GTS_Targa_Autofr%C3%BChling_Ulm_2025_DSC_8750.jpg/1280px-2025_Porsche_992_Carrera_GTS_Targa_Autofr%C3%BChling_Ulm_2025_DSC_8750.jpg",
+            "legenda": "Traseira e escapes do 911 Targa GTS (992)",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_GTS_Targa_Autofr%C3%BChling_Ulm_2025_DSC_8750.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0972%29.jpg/1280px-GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0972%29.jpg",
+            "legenda": "Painel do 911 Cabriolet (992)",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS0972).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Porsche_911%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0858%29.jpg/1280px-Porsche_911%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0858%29.jpg",
+            "legenda": "Faixa de luz contínua no 911 Cabriolet (992)",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_911,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0858).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Porsche_992_Cabrio_Carrera_S_Genf_2019_1Y7A5422.jpg/1280px-Porsche_992_Cabrio_Carrera_S_Genf_2019_1Y7A5422.jpg",
+            "legenda": "Cabine do 911 Carrera S Cabriolet (992)",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_992_Cabrio_Carrera_S_Genf_2019_1Y7A5422.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Porsche_992_911_Carrera_4_GTS_Convertible_Crayon_%289%29.jpg/1280px-Porsche_992_911_Carrera_4_GTS_Convertible_Crayon_%289%29.jpg",
+            "legenda": "Frente do 911 Carrera 4 GTS Cabriolet (992)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_992_911_Carrera_4_GTS_Convertible_Crayon_(9).jpg"
+          }
+        }
       }
     },
     {
@@ -225,7 +267,49 @@
             "titulo": "Controle DSC",
             "texto": "Estabilidade com modos para pista e rua."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/S58_Engine.jpg/1280px-S58_Engine.jpg",
+            "legenda": "Motor S58 em um BMW M3 Competition, da mesma família do M4",
+            "autor": "Steste8",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:S58_Engine.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_%281%29.jpg/1280px-BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_%281%29.jpg",
+            "legenda": "Cockpit do M4 Competition (G82)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_(1).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/BMW_G82_M4_Competition_Tanzanite_Blue_Metallic_%2826%29.jpg/1280px-BMW_G82_M4_Competition_Tanzanite_Blue_Metallic_%2826%29.jpg",
+            "legenda": "Farol do M4 Competition (G82)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_G82_M4_Competition_Tanzanite_Blue_Metallic_(26).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_%285%29.jpg/1280px-BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_%285%29.jpg",
+            "legenda": "Bancos M do M4 Competition (G82)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_G82_M4_Competition_Extended_Merino_Leather_Kyalami_Orange_Black_(5).jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_tire_wheel_of_BMW_M4_Coup%C3%A9_Competition_M_xDrive_%28G82%29_with_M_Performance_Parts.jpg/1280px-The_tire_wheel_of_BMW_M4_Coup%C3%A9_Competition_M_xDrive_%28G82%29_with_M_Performance_Parts.jpg",
+            "legenda": "Roda e freio do M4 Competition com peças M Performance",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_BMW_M4_Coup%C3%A9_Competition_M_xDrive_(G82)_with_M_Performance_Parts.jpg"
+          }
+        }
       }
     },
     {
@@ -302,7 +386,49 @@
             "titulo": "Assistente de direção",
             "texto": "Ajuda a manter o carro centralizado na faixa."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2015_Mercedes-Benz_S_63_AMG_%28C_217%29_coupe_%2816515621890%29.jpg/1280px-2015_Mercedes-Benz_S_63_AMG_%28C_217%29_coupe_%2816515621890%29.jpg",
+            "legenda": "Escapes do S 63 AMG Coupé (C217)",
+            "autor": "Jeremy from Sydney, Australia",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_S_63_AMG_(C_217)_coupe_(16515621890).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_interior_of_Mercedes-Benz_S63_AMG_4MATIC_Coup%C3%A9_%28C217%29.JPG/1280px-The_interior_of_Mercedes-Benz_S63_AMG_4MATIC_Coup%C3%A9_%28C217%29.JPG",
+            "legenda": "Painel do S 63 AMG Coupé (C217)",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_interior_of_Mercedes-Benz_S63_AMG_4MATIC_Coup%C3%A9_(C217).JPG"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mercedes-Benz_S560_OLED_Tail_Light_at_the_New_York_International_Auto_Show_NYIAS_%2839516115240%29.jpg/1280px-Mercedes-Benz_S560_OLED_Tail_Light_at_the_New_York_International_Auto_Show_NYIAS_%2839516115240%29.jpg",
+            "legenda": "Lanterna OLED do S 560 (linha 2017)",
+            "autor": "Nan Palmero from San Antonio, TX, USA",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S560_OLED_Tail_Light_at_the_New_York_International_Auto_Show_NYIAS_(39516115240).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_%28C217%29_interior.JPG/1280px-Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_%28C217%29_interior.JPG",
+            "legenda": "Cabine do S 63 AMG Coupé (C217)",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_(C217)_interior.JPG"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_tire_wheel_of_Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_%28C217%29.JPG/1280px-The_tire_wheel_of_Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_%28C217%29.JPG",
+            "legenda": "Roda e freio do S 63 AMG Coupé (C217)",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_Mercedes-Benz_S_63_AMG_4MATIC_Coup%C3%A9_(C217).JPG"
+          }
+        }
       }
     },
     {
@@ -379,7 +505,49 @@
             "titulo": "Cruzeiro adaptativo",
             "texto": "Com assistente que acompanha a faixa."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2837%29.jpg/1280px-Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2837%29.jpg",
+            "legenda": "Escapes do Range Rover Sport SV (L461)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(37).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2816%29.jpg/1280px-Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2816%29.jpg",
+            "legenda": "Farol do Range Rover Sport SV (L461)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(16).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Land_Rover_Range_Rover_Sport_P360_Dynamic_HSE_L461_Santorini_Black_%2832%29.jpg/1280px-Land_Rover_Range_Rover_Sport_P360_Dynamic_HSE_L461_Santorini_Black_%2832%29.jpg",
+            "legenda": "Lanterna do Range Rover Sport Dynamic HSE (L461)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Sport_P360_Dynamic_HSE_L461_Santorini_Black_(32).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Range_Rover_Sport_Series_III_1X7A7025.jpg/1280px-Range_Rover_Sport_Series_III_1X7A7025.jpg",
+            "legenda": "Cabine do Range Rover Sport (L461)",
+            "autor": "Alexander-93",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_Series_III_1X7A7025.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2821%29.jpg/1280px-Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_%2821%29.jpg",
+            "legenda": "Roda de 23\" e freio do Range Rover Sport SV (L461)",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(21).jpg"
+          }
+        }
       }
     },
     {
@@ -456,7 +624,49 @@
             "titulo": "Controle de estabilidade",
             "texto": "Calibrado em conjunto com o LDVI."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lamborghini_Huracan%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0755%29.jpg/1280px-Lamborghini_Huracan%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0755%29.jpg",
+            "legenda": "Traseira do Huracán EVO Spyder",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0755).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0537.jpg/1280px-Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0537.jpg",
+            "legenda": "Volante do Huracán EVO Spyder",
+            "autor": "Johannes Maximilian",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0537.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lamborghini_7BA-ZFDGFB_Hurac%C3%A1n_EVO_RWD_Spyder_%2823112610211%29.jpg/1280px-Lamborghini_7BA-ZFDGFB_Hurac%C3%A1n_EVO_RWD_Spyder_%2823112610211%29.jpg",
+            "legenda": "Lateral do Huracán EVO RWD Spyder",
+            "autor": "先従隗始",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_7BA-ZFDGFB_Hurac%C3%A1n_EVO_RWD_Spyder_(23112610211).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0538.jpg/1280px-Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0538.jpg",
+            "legenda": "Bancos do Huracán EVO Spyder",
+            "autor": "Johannes Maximilian",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0538.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lamborghini_ABA-ZFDGF_Hurac%C3%A1n_EVO_%2823112610225%29.jpg/1280px-Lamborghini_ABA-ZFDGF_Hurac%C3%A1n_EVO_%2823112610225%29.jpg",
+            "legenda": "Roda e freio do Huracán EVO",
+            "autor": "先従隗始",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_ABA-ZFDGF_Hurac%C3%A1n_EVO_(23112610225).jpg"
+          }
+        }
       }
     },
     {
@@ -533,7 +743,49 @@
             "titulo": "Faróis LED Matrix",
             "texto": "Facho adaptativo para viagens à noite."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Porsche_Cayenne_Coup%C3%A9_Turbo_%2848776650141%29.jpg/1280px-Porsche_Cayenne_Coup%C3%A9_Turbo_%2848776650141%29.jpg",
+            "legenda": "Cayenne Turbo Coupé",
+            "autor": "L.C. Nøttaasen from Sandnes, Norway",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Turbo_(48776650141).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Porsche_Cayenne_Turbo_Back_IMG_0643.jpg/1280px-Porsche_Cayenne_Turbo_Back_IMG_0643.jpg",
+            "legenda": "Traseira e aerofólio do Cayenne Turbo",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Turbo_Back_IMG_0643.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1052.jpg/1280px-Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1052.jpg",
+            "legenda": "Linha do teto do Cayenne Coupé",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1052.jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2018_Porsche_Cayenne_S_Interior.jpg/1280px-2018_Porsche_Cayenne_S_Interior.jpg",
+            "legenda": "Cabine do Cayenne S 2018",
+            "autor": "Vauxford",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1050.jpg/1280px-Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1050.jpg",
+            "legenda": "Faróis do Cayenne Coupé",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Top_Marques_2019_IMG_1050.jpg"
+          }
+        }
       }
     },
     {
@@ -610,7 +862,49 @@
             "titulo": "Controle ESC",
             "texto": "Com modo esportivo para quem conhece o carro."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1192%29.jpg/1280px-Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1192%29.jpg",
+            "legenda": "Escape do R8 V10 Decennium",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Decennium,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1192).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Audi_R8_4S_Cockpit.JPG/1280px-Audi_R8_4S_Cockpit.JPG",
+            "legenda": "Volante e virtual cockpit do R8 (4S)",
+            "autor": "KarleHorn",
+            "licenca": "CC BY 3.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Audi_R8_4S_Cockpit.JPG"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1193%29.jpg/1280px-Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1193%29.jpg",
+            "legenda": "Detalhe da grade do R8 V10 Decennium",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Decennium,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1193).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2023_Audi_R8_Coupe_V10_Performance_RWD_at_Audi_Manchester_03.jpg/1280px-2023_Audi_R8_Coupe_V10_Performance_RWD_at_Audi_Manchester_03.jpg",
+            "legenda": "Cabine do R8 Coupé V10 Performance 2023",
+            "autor": "MoCars",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2023_Audi_R8_Coupe_V10_Performance_RWD_at_Audi_Manchester_03.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1183%29.jpg/1280px-Audi_R8_V10_Decennium%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1183%29.jpg",
+            "legenda": "Roda e freio do R8 V10 Decennium",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Decennium,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1183).jpg"
+          }
+        }
       }
     },
     {
@@ -687,7 +981,49 @@
             "titulo": "Controle de estabilidade",
             "texto": "Atua conforme o modo escolhido no Manettino."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ferrari_F8_at_the_Pavilion_Hotel_Kuala_Lumpur%2C_Malaysia_%28DSCF1039%29.jpg/1280px-Ferrari_F8_at_the_Pavilion_Hotel_Kuala_Lumpur%2C_Malaysia_%28DSCF1039%29.jpg",
+            "legenda": "Tampa do motor da F8 Tributo",
+            "autor": "Yu Chu Chin",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_at_the_Pavilion_Hotel_Kuala_Lumpur,_Malaysia_(DSCF1039).jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ferrari_F8_Tributo_Genf_2019_1Y7A5671.jpg/1280px-Ferrari_F8_Tributo_Genf_2019_1Y7A5671.jpg",
+            "legenda": "Volante e painel da F8 Tributo",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_Tributo_Genf_2019_1Y7A5671.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ferrari_7BA-F142CE_F8_Spider_%2822080709450%29.jpg/1280px-Ferrari_7BA-F142CE_F8_Spider_%2822080709450%29.jpg",
+            "legenda": "Emblema do cavalinho em uma F8 Spider",
+            "autor": "先従隗始",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Spider_(22080709450).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ferrari_F8_Spider_%282023%29_%2854091887718%29.jpg/1280px-Ferrari_F8_Spider_%282023%29_%2854091887718%29.jpg",
+            "legenda": "Cabine da F8 Spider 2023",
+            "autor": "Charles from Port Chester, New York",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_Spider_(2023)_(54091887718).jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ferrari_7BA-F142CE_F8_Tributo_%28No.48%29_%2824052609355%29.jpg/1280px-Ferrari_7BA-F142CE_F8_Tributo_%28No.48%29_%2824052609355%29.jpg",
+            "legenda": "Roda e freio da F8 Tributo",
+            "autor": "先従隗始",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Tributo_(No.48)_(24052609355).jpg"
+          }
+        }
       }
     },
     {
@@ -764,7 +1100,49 @@
             "titulo": "Frenagem aerodinâmica",
             "texto": "O aerofólio se levanta para ajudar a parar o carro."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rear_720S.jpg/1280px-Rear_720S.jpg",
+            "legenda": "Traseira e escapes do 720S",
+            "autor": "Will12387",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Rear_720S.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/McLaren_720S_Spider_Genf_2019_1Y7A5682.jpg/1280px-McLaren_720S_Spider_Genf_2019_1Y7A5682.jpg",
+            "legenda": "Painel do 720S Spider",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:McLaren_720S_Spider_Genf_2019_1Y7A5682.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Geneva_Auto_Salon_2017_%2832664689033%29.jpg/1280px-Geneva_Auto_Salon_2017_%2832664689033%29.jpg",
+            "legenda": "Farol do 720S",
+            "autor": "The Car Spy",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Geneva_Auto_Salon_2017_(32664689033).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2017-03-07_Geneva_Motor_Show_1142.JPG/1280px-2017-03-07_Geneva_Motor_Show_1142.JPG",
+            "legenda": "Cabine do 720S",
+            "autor": "Norbert Aepli, Switzerland",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2017-03-07_Geneva_Motor_Show_1142.JPG"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2017-03-07_Geneva_Motor_Show_1141.JPG/1280px-2017-03-07_Geneva_Motor_Show_1141.JPG",
+            "legenda": "Roda e freio do 720S",
+            "autor": "Norbert Aepli, Switzerland",
+            "licenca": "CC BY 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2017-03-07_Geneva_Motor_Show_1141.JPG"
+          }
+        }
       }
     },
     {
@@ -841,7 +1219,49 @@
             "titulo": "Controle de estabilidade",
             "texto": "Com calibração para uso esportivo."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2018_Aston_Martin_Vantage_prototype_%28Hong_Kong%29_engine.jpg/1280px-2018_Aston_Martin_Vantage_prototype_%28Hong_Kong%29_engine.jpg",
+            "legenda": "Motor V8 biturbo do Vantage (protótipo)",
+            "autor": "Malchick743 (ALJMW/MGJMW)",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2018_Aston_Martin_Vantage_prototype_(Hong_Kong)_engine.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vtghk180201-6385besg.jpg/1280px-Vtghk180201-6385besg.jpg",
+            "legenda": "Painel digital do Vantage (protótipo)",
+            "autor": "Malchick743 (ALJMW/MGJMW)",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Vtghk180201-6385besg.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Geneva_International_Motor_Show_2018%2C_Le_Grand-Saconnex_%281X7A1586%29.jpg/1280px-Geneva_International_Motor_Show_2018%2C_Le_Grand-Saconnex_%281X7A1586%29.jpg",
+            "legenda": "Traseira do Vantage",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1586).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2019_Aston_Martin_V8_Vantage_Interior_4.0.jpg/1280px-2019_Aston_Martin_V8_Vantage_Interior_4.0.jpg",
+            "legenda": "Cabine do Vantage V8 2019",
+            "autor": "Vauxford",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_V8_Vantage_Interior_4.0.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aston_Martin_Vantage_%28No.17%29_%2824052609465%29.jpg/1280px-Aston_Martin_Vantage_%28No.17%29_%2824052609465%29.jpg",
+            "legenda": "Roda e freio do Vantage 2020",
+            "autor": "先従隗始",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vantage_(No.17)_(24052609465).jpg"
+          }
+        }
       }
     },
     {
@@ -918,7 +1338,49 @@
             "titulo": "Assistentes de direção",
             "texto": "Pacotes de apoio para cidade e estrada."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bentley_Continental_GT_Speed_%283rd_gen.%29_Auto_Zuerich_2021_IMG_0172.jpg/1280px-Bentley_Continental_GT_Speed_%283rd_gen.%29_Auto_Zuerich_2021_IMG_0172.jpg",
+            "legenda": "Traseira e escape do Continental GT Speed",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed_(3rd_gen.)_Auto_Zuerich_2021_IMG_0172.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bentley_Continental_GT_Speed_%281%29.jpg/1280px-Bentley_Continental_GT_Speed_%281%29.jpg",
+            "legenda": "Continental GT Speed na Place Vendôme, em Paris",
+            "autor": "Mathious Ier",
+            "licenca": "CC0",
+            "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed_(1).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_frontview_of_Bentley_CONTINENTAL_GT_III_Speed.jpg/1280px-The_frontview_of_Bentley_CONTINENTAL_GT_III_Speed.jpg",
+            "legenda": "Grade escurecida do Continental GT Speed",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Bentley_CONTINENTAL_GT_III_Speed.jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bentley_Continental_GT_II_planche_de_bord_%281%29.jpg/1280px-Bentley_Continental_GT_II_planche_de_bord_%281%29.jpg",
+            "legenda": "Painel e tela central do Continental GT",
+            "autor": "Y.Leclercq",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_II_planche_de_bord_(1).jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bentley_Continental_GT_Speed_%283rd_gen.%29_IMG_0015.jpg/1280px-Bentley_Continental_GT_Speed_%283rd_gen.%29_IMG_0015.jpg",
+            "legenda": "Lateral e rodas do Continental GT Speed",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed_(3rd_gen.)_IMG_0015.jpg"
+          }
+        }
       }
     },
     {
@@ -995,7 +1457,49 @@
             "titulo": "Câmeras de manobra",
             "texto": "Ajudam a estacionar um carro desse porte."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2019_Mercedes-AMG_G_63.jpg/1280px-2019_Mercedes-AMG_G_63.jpg",
+            "legenda": "Frente do AMG G 63 2019",
+            "autor": "Chanokchon",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-AMG_G_63.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_meter_of_Mercedes-AMG_G63_%28W464%29.jpg/1280px-The_meter_of_Mercedes-AMG_G63_%28W464%29.jpg",
+            "legenda": "Painel digital do AMG G 63",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_meter_of_Mercedes-AMG_G63_(W464).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Blinker_Mercedes_G-Klasse_AMG_2018.jpg/1280px-Blinker_Mercedes_G-Klasse_AMG_2018.jpg",
+            "legenda": "Seta sobre o para-lama da Classe G AMG 2018",
+            "autor": "Peteratkins",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Blinker_Mercedes_G-Klasse_AMG_2018.jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercedes-AMG_G_63_%28W463A%29_interior.jpg/1280px-Mercedes-AMG_G_63_%28W463A%29_interior.jpg",
+            "legenda": "Cabine do AMG G 63",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G_63_(W463A)_interior.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_tire_wheel_of_Mercedes-AMG_G_63_%28W463A%29.jpg/1280px-The_tire_wheel_of_Mercedes-AMG_G_63_%28W463A%29.jpg",
+            "legenda": "Roda e freio do AMG G 63",
+            "autor": "Tokumeigakarinoaoshima",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_Mercedes-AMG_G_63_(W463A).jpg"
+          }
+        }
       }
     },
     {
@@ -1072,7 +1576,49 @@
             "titulo": "Assistente de frenagem",
             "texto": "Monitora o trânsito à frente."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Porsche_Taycan_at_IAA_2019_IMG_0184.jpg/1280px-Porsche_Taycan_at_IAA_2019_IMG_0184.jpg",
+            "legenda": "Conjunto elétrico do Taycan exposto no salão IAA 2019",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_at_IAA_2019_IMG_0184.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Porsche_Taycan_Turbo_S_Chalk_%288%29.jpg/1280px-Porsche_Taycan_Turbo_S_Chalk_%288%29.jpg",
+            "legenda": "Tampa de recarga do Taycan Turbo S",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_Chalk_(8).jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Porsche_Taycan_Turbo_S_Chalk_%2812%29.jpg/1280px-Porsche_Taycan_Turbo_S_Chalk_%2812%29.jpg",
+            "legenda": "Traseira do Taycan Turbo S",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_Chalk_(12).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Porsche_Experience_%2848776297423%29.jpg/1280px-Porsche_Experience_%2848776297423%29.jpg",
+            "legenda": "Painel e telas do Taycan",
+            "autor": "L.C. Nøttaasen from Sandnes, Norway",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Experience_(48776297423).jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Porsche_Taycan_Turbo_S_Chalk_%287%29.jpg/1280px-Porsche_Taycan_Turbo_S_Chalk_%287%29.jpg",
+            "legenda": "Roda e freio do Taycan Turbo S",
+            "autor": "Damian B Oh",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_Chalk_(7).jpg"
+          }
+        }
       }
     },
     {
@@ -1149,7 +1695,49 @@
             "titulo": "Assistentes de direção",
             "texto": "Alertas de faixa e de colisão."
           }
-        ]
+        ],
+        "fotos": {
+          "motor": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BMW_M5_Motor_IMG_0365.jpg/1280px-BMW_M5_Motor_IMG_0365.jpg",
+            "legenda": "Motor do M5 First Edition (F90)",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_M5_Motor_IMG_0365.jpg"
+          },
+          "tecnologia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_M5_Competition_IMG_0799.jpg/1280px-BMW_M5_Competition_IMG_0799.jpg",
+            "legenda": "M5 Competition (F90)",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_IMG_0799.jpg"
+          },
+          "design": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BMW_M5_Competition_%2832360476288%29.jpg/1280px-BMW_M5_Competition_%2832360476288%29.jpg",
+            "legenda": "Lanterna e emblema do M5 Competition (F90)",
+            "autor": "Nan Palmero from San Antonio, TX, USA",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_(32360476288).jpg"
+          },
+          "conforto": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/BMW_M5_Cockpit_IMG_0361.jpg/1280px-BMW_M5_Cockpit_IMG_0361.jpg",
+            "legenda": "Cabine do M5 First Edition (F90)",
+            "autor": "Alexander Migl",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_M5_Cockpit_IMG_0361.jpg"
+          },
+          "seguranca": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/BMW_M5%2C_IAA_2017%2C_Frankfurt_%281Y7A3291%29.jpg/1280px-BMW_M5%2C_IAA_2017%2C_Frankfurt_%281Y7A3291%29.jpg",
+            "legenda": "Câmera de ré do M5 (F90)",
+            "autor": "Matti Blume",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "fonte": "https://commons.wikimedia.org/wiki/File:BMW_M5,_IAA_2017,_Frankfurt_(1Y7A3291).jpg"
+          }
+        }
       }
     }
   ],

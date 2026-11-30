@@ -81,6 +81,7 @@ Para restaurar os dados de exemplo originais: `npm run reset-db`.
 > - `Modelo.modelo3dId` e `Modelo.modelo3dCredito` (opcionais): id do modelo 3D no Sketchfab (o cadastro aceita o link colado) e o crédito do autor.
 > - `Modelo.modelo3dDistancia` (opcional): distância de câmera em que o carro cabe inteiro durante todo o giro do 3D. Foi medida uma vez para cada modelo; o visualizador só a ajusta à proporção da tela.
 > - `Modelo.ficha` (opcional, `models/FichaTecnica.ts`): ficha técnica usada na página do carro (potência, torque, 0–100 km/h, velocidade máxima, câmbio, tração e os destaques de cada capítulo). Os valores são aproximados e servem só para demonstração; não foram conferidos em fontes oficiais dos fabricantes.
+> - `FichaTecnica.fotos` (opcional): foto real de cada capítulo, com legenda, autor, licença e link da página original (componente `FotoDetalhe`).
 
 ## Estrutura de pastas
 
@@ -130,6 +131,12 @@ Locadora de Veiculos/
 | Locações — modo escuro | |
 | --- | --- |
 | ![Locações](docs/prints/locacoes-escuro.jpg) | |
+
+## Créditos das fotos
+
+Os capítulos da página de cada carro usam 70 fotos reais do [Wikimedia Commons](https://commons.wikimedia.org), 5 por modelo, todas com licença livre (CC0, CC BY ou CC BY-SA). A legenda, o autor (com link para a página original) e a licença aparecem sobre cada foto e ficam em `ficha.fotos`, no `db.json`. As fotos são exibidas com recorte, para caber na moldura.
+
+Algumas mostram outra versão ou outro ano do mesmo modelo; quando essa informação é conhecida, ela aparece na legenda (por exemplo, o S 63 no lugar do S 65). As fotos são carregadas do Wikimedia e precisam de internet; se uma falhar, o site mostra a imagem do carro.
 
 ## Créditos dos modelos 3D
 

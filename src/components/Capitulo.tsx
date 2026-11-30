@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
-import type { Destaque } from "../models/FichaTecnica";
+import type { Destaque, FotoFicha } from "../models/FichaTecnica";
 import { Cena } from "./Cena";
+import { FotoDetalhe } from "./FotoDetalhe";
 
 interface CapituloProps {
   numero: number;
@@ -8,6 +9,9 @@ interface CapituloProps {
   frase: string;
   icone: string;
   itens: Destaque[];
+  /** Foto real do assunto do capítulo. */
+  foto?: FotoFicha;
+  /** Imagem do carro, usada quando não há foto. */
   imagem?: string;
   /** Ponto do carro em que o "zoom" foca, em CSS (ex.: "30% 60%"). */
   foco?: string;
@@ -17,10 +21,10 @@ interface CapituloProps {
 
 /**
  * Capítulo da apresentação do modelo (tecnologia, design, conforto...).
- * Fica preso na tela enquanto a rolagem aproxima a câmera de um detalhe do carro
+ * Fica preso na tela enquanto a rolagem move a câmera sobre uma foto do assunto
  * e revela os destaques um a um.
  */
-export function Capitulo({ numero, titulo, frase, icone, itens, imagem, foco = "50% 55%", invertido = false }: CapituloProps) {
+export function Capitulo({ numero, titulo, frase, icone, itens, foto, imagem, foco = "50% 55%", invertido = false }: CapituloProps) {
   return (
     <Cena altura={1.7} fundo={["luzes", "poeira"]} className={`cena-escura capitulo ${invertido ? "invertido" : ""}`} rotulo={titulo}>
       <div className="container-site capitulo-grade">
@@ -39,9 +43,9 @@ export function Capitulo({ numero, titulo, frase, icone, itens, imagem, foco = "
             ))}
           </ul>
         </div>
-        <div className="capitulo-imagem" aria-hidden="true">
-          {imagem && <img src={imagem} alt="" loading="lazy" style={{ transformOrigin: foco }} />}
-          <span className="capitulo-mira" />
+        <div className="capitulo-imagem">
+          <FotoDetalhe foto={foto} imagem={imagem} foco={foco} />
+          <span className="capitulo-mira" aria-hidden="true" />
         </div>
       </div>
     </Cena>
