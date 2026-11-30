@@ -1,0 +1,1580 @@
+{
+  "marcas": [
+    {
+      "id": "1",
+      "nome": "Porsche"
+    },
+    {
+      "id": "2",
+      "nome": "BMW"
+    },
+    {
+      "id": "3",
+      "nome": "Mercedes-Benz"
+    },
+    {
+      "id": "4",
+      "nome": "Land Rover"
+    },
+    {
+      "id": "5",
+      "nome": "Lamborghini"
+    },
+    {
+      "id": "6",
+      "nome": "Audi"
+    },
+    {
+      "id": "7",
+      "nome": "Ferrari"
+    },
+    {
+      "id": "8",
+      "nome": "McLaren"
+    },
+    {
+      "id": "9",
+      "nome": "Aston Martin"
+    },
+    {
+      "id": "10",
+      "nome": "Bentley"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Premium",
+      "valorLocacao": 890
+    },
+    {
+      "id": "2",
+      "nome": "SUV de Luxo",
+      "valorLocacao": 1450
+    },
+    {
+      "id": "3",
+      "nome": "Esportivo",
+      "valorLocacao": 1890
+    },
+    {
+      "id": "4",
+      "nome": "Superesportivo",
+      "valorLocacao": 4900
+    },
+    {
+      "id": "5",
+      "nome": "Gran Turismo",
+      "valorLocacao": 2290
+    },
+    {
+      "id": "6",
+      "nome": "Elétrico",
+      "valorLocacao": 1690
+    }
+  ],
+  "modelos": [
+    {
+      "id": "1",
+      "nome": "911 Carrera 4S",
+      "ano": 2025,
+      "marcaId": "1",
+      "categoriaId": "3",
+      "imagemUrl": "/carros/modelo-1.webp",
+      "modelo3dId": "4e324fdfada24355aba3f34cf09a9552",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "modelo3dDistancia": 2.26,
+      "ficha": {
+        "slogan": "O esportivo de referência, agora com tração integral.",
+        "motor": "3.0 boxer seis cilindros biturbo",
+        "potenciaCv": 450,
+        "torqueNm": 530,
+        "aceleracao": 3.6,
+        "velocidadeMaxima": 306,
+        "cambio": "PDK de dupla embreagem, 8 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Central de 10,9\"",
+            "texto": "Navegação, música e ajustes do carro numa tela sensível ao toque."
+          },
+          {
+            "titulo": "Wet Mode",
+            "texto": "Sensores percebem a pista molhada e sugerem o modo de condução seguro."
+          },
+          {
+            "titulo": "Suspensão PASM",
+            "texto": "Amortecedores adaptativos que leem o piso a cada instante."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Faixa de luz contínua",
+            "texto": "A traseira é cortada por uma única linha de LED de ponta a ponta."
+          },
+          {
+            "titulo": "Faróis de quatro pontos",
+            "texto": "Assinatura luminosa full-LED reconhecível de longe."
+          },
+          {
+            "titulo": "Rodas 20\" e 21\"",
+            "texto": "Eixo traseiro mais largo, com rodas maiores atrás."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Bancos com ajuste elétrico",
+            "texto": "Posição de dirigir baixa, com apoio lateral firme."
+          },
+          {
+            "titulo": "Conta-giros analógico",
+            "texto": "O clássico ponteiro central entre duas telas digitais."
+          },
+          {
+            "titulo": "Isolamento acústico",
+            "texto": "Silêncio em viagem, ronco do boxer quando você quiser."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de 350 mm",
+            "texto": "Pinças de seis pistões na dianteira."
+          },
+          {
+            "titulo": "Frenagem de emergência",
+            "texto": "Alerta e intervenção automática diante de obstáculos."
+          },
+          {
+            "titulo": "Controle PSM",
+            "texto": "Estabilidade eletrônica calibrada para uso esportivo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "nome": "M4 Competition",
+      "ano": 2025,
+      "marcaId": "2",
+      "categoriaId": "3",
+      "imagemUrl": "/carros/modelo-2.webp",
+      "modelo3dId": "d3f07b471d9f4a2c9a2acf79d88a3645",
+      "modelo3dCredito": "ngon_3d (CC BY-NC)",
+      "modelo3dDistancia": 1.86,
+      "ficha": {
+        "slogan": "Seis cilindros em linha e tração traseira, do jeito que um M deve ser.",
+        "motor": "3.0 seis cilindros em linha biturbo",
+        "potenciaCv": 510,
+        "torqueNm": 650,
+        "aceleracao": 3.9,
+        "velocidadeMaxima": 250,
+        "cambio": "M Steptronic, 8 marchas",
+        "tracao": "Traseira",
+        "tecnologia": [
+          {
+            "titulo": "Cockpit digital",
+            "texto": "Painel de 12,3\" e central multimídia integrados."
+          },
+          {
+            "titulo": "Botões M1 e M2",
+            "texto": "Dois ajustes completos do carro salvos no volante."
+          },
+          {
+            "titulo": "M Traction Control",
+            "texto": "Dez níveis de intervenção do controle de tração."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Grade vertical",
+            "texto": "A grade em duplo rim mais marcante da linha BMW."
+          },
+          {
+            "titulo": "Teto de fibra de carbono",
+            "texto": "Mais leve e com centro de gravidade mais baixo."
+          },
+          {
+            "titulo": "Faróis full-LED",
+            "texto": "Assinatura em L com luzes adaptativas."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Bancos M Sport",
+            "texto": "Ajustes elétricos e apoio lateral para curvas."
+          },
+          {
+            "titulo": "Som Harman Kardon",
+            "texto": "Áudio surround ajustado para a cabine."
+          },
+          {
+            "titulo": "Climatização automática",
+            "texto": "Temperatura independente para motorista e passageiro."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios M Compound",
+            "texto": "Projetados para frenagens repetidas sem perder força."
+          },
+          {
+            "titulo": "Alerta de faixa",
+            "texto": "Aviso quando o carro sai da faixa sem sinalizar."
+          },
+          {
+            "titulo": "Controle DSC",
+            "texto": "Estabilidade com modos para pista e rua."
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "nome": "S 65 AMG Coupé",
+      "ano": 2020,
+      "marcaId": "3",
+      "categoriaId": "1",
+      "imagemUrl": "/carros/modelo-3.webp",
+      "modelo3dId": "a9a2e24df28049ce83e9c35cc1a2b3fa",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "modelo3dDistancia": 2.33,
+      "ficha": {
+        "slogan": "Doze cilindros e um cupê sem coluna central, puro grand tourer.",
+        "motor": "6.0 V12 biturbo",
+        "potenciaCv": 630,
+        "torqueNm": 1000,
+        "aceleracao": 4.1,
+        "velocidadeMaxima": 250,
+        "cambio": "AMG Speedshift, 7 marchas",
+        "tracao": "Traseira",
+        "tecnologia": [
+          {
+            "titulo": "Duas telas de 12,3\"",
+            "texto": "Painel e multimídia lado a lado sob um único vidro."
+          },
+          {
+            "titulo": "Suspensão ativa",
+            "texto": "A carroceria se inclina para dentro das curvas, como uma moto."
+          },
+          {
+            "titulo": "Faróis Multibeam",
+            "texto": "Facho que se adapta ao tráfego sem ofuscar ninguém."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Sem coluna B",
+            "texto": "Com os vidros abertos, a lateral fica totalmente livre."
+          },
+          {
+            "titulo": "Rodas forjadas de 20\"",
+            "texto": "Desenho exclusivo da AMG."
+          },
+          {
+            "titulo": "Proporções de cupê",
+            "texto": "Capô longo e caimento suave até a traseira."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Bancos com massagem",
+            "texto": "Aquecimento, ventilação e programas de massagem."
+          },
+          {
+            "titulo": "Som Burmester",
+            "texto": "Alto-falantes de alta fidelidade espalhados pela cabine."
+          },
+          {
+            "titulo": "Luz ambiente",
+            "texto": "Dezenas de cores para criar o clima da viagem."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "PRE-SAFE",
+            "texto": "Prepara cintos e bancos quando detecta risco de colisão."
+          },
+          {
+            "titulo": "Distronic",
+            "texto": "Mantém a distância do carro da frente sozinho."
+          },
+          {
+            "titulo": "Assistente de direção",
+            "texto": "Ajuda a manter o carro centralizado na faixa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "nome": "Range Rover Sport",
+      "ano": 2022,
+      "marcaId": "4",
+      "categoriaId": "2",
+      "imagemUrl": "/carros/modelo-4.webp",
+      "modelo3dId": "948798eadccf4eff8c9f713d00926447",
+      "modelo3dCredito": "eugene.korolev (Editorial)",
+      "modelo3dDistancia": 1.35,
+      "ficha": {
+        "slogan": "O SUV que vai do asfalto à trilha sem perder a compostura.",
+        "motor": "4.4 V8 biturbo",
+        "potenciaCv": 530,
+        "torqueNm": 750,
+        "aceleracao": 4.5,
+        "velocidadeMaxima": 250,
+        "cambio": "Automático, 8 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Tela curva de 13,1\"",
+            "texto": "Multimídia Pivi Pro com resposta rápida ao toque."
+          },
+          {
+            "titulo": "Terrain Response 2",
+            "texto": "Escolhe sozinho o melhor ajuste para cada terreno."
+          },
+          {
+            "titulo": "Suspensão a ar",
+            "texto": "Altura e firmeza variáveis conforme o caminho."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Faróis Digital LED",
+            "texto": "Iluminação de alta precisão com assinatura fina."
+          },
+          {
+            "titulo": "Maçanetas embutidas",
+            "texto": "Superfícies limpas que saem só quando você chega."
+          },
+          {
+            "titulo": "Rodas de até 23\"",
+            "texto": "Presença de SUV esportivo de alto padrão."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Cancelamento de ruído",
+            "texto": "A cabine anula ruídos da estrada como um fone."
+          },
+          {
+            "titulo": "Purificação do ar",
+            "texto": "Filtragem de partículas e alérgenos na cabine."
+          },
+          {
+            "titulo": "Som Meridian",
+            "texto": "Áudio imersivo para todos os ocupantes."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Câmera 360°",
+            "texto": "Visão do entorno do carro em três dimensões."
+          },
+          {
+            "titulo": "Travessia de 900 mm",
+            "texto": "Atravessa trechos alagados com segurança."
+          },
+          {
+            "titulo": "Cruzeiro adaptativo",
+            "texto": "Com assistente que acompanha a faixa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "nome": "Huracán EVO Spyder",
+      "ano": 2021,
+      "marcaId": "5",
+      "categoriaId": "4",
+      "imagemUrl": "/carros/modelo-5.webp",
+      "modelo3dId": "2650599973b649ddb4460ff6c03e4aa2",
+      "modelo3dCredito": "OneSteven (Sketchfab Store)",
+      "modelo3dDistancia": 1.32,
+      "ficha": {
+        "slogan": "Um V10 aspirado ao ar livre: o teto abre e o som invade tudo.",
+        "motor": "5.2 V10 aspirado",
+        "potenciaCv": 640,
+        "torqueNm": 600,
+        "aceleracao": 3.1,
+        "velocidadeMaxima": 325,
+        "cambio": "Dupla embreagem, 7 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "LDVI",
+            "texto": "Uma central prevê o comportamento do carro e ajusta tudo antes."
+          },
+          {
+            "titulo": "Esterçamento traseiro",
+            "texto": "As rodas de trás também viram para mais agilidade."
+          },
+          {
+            "titulo": "Tela de 8,4\"",
+            "texto": "Comandos do carro e conectividade no console."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Capota em 17 segundos",
+            "texto": "Abre e fecha em movimento, a baixa velocidade."
+          },
+          {
+            "titulo": "Escapes elevados",
+            "texto": "Saídas altas no centro da traseira."
+          },
+          {
+            "titulo": "Aerodinâmica ativa",
+            "texto": "Difusor e asas que colam o carro no chão."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Modos ANIMA",
+            "texto": "Strada, Sport e Corsa num seletor no volante."
+          },
+          {
+            "titulo": "Bancos esportivos",
+            "texto": "Ajuste elétrico e acabamento em couro."
+          },
+          {
+            "titulo": "Apple CarPlay",
+            "texto": "Seu celular integrado à central."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de carbono-cerâmica",
+            "texto": "Potentes, leves e resistentes ao calor."
+          },
+          {
+            "titulo": "Chassi híbrido",
+            "texto": "Alumínio e fibra de carbono na estrutura."
+          },
+          {
+            "titulo": "Controle de estabilidade",
+            "texto": "Calibrado em conjunto com o LDVI."
+          }
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "nome": "Cayenne Turbo Coupé",
+      "ano": 2020,
+      "marcaId": "1",
+      "categoriaId": "2",
+      "imagemUrl": "/carros/modelo-6.webp",
+      "modelo3dId": "4774f59cbb1146be81cffd795f61a9f6",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "modelo3dDistancia": 1.92,
+      "ficha": {
+        "slogan": "Silhueta de cupê com a força de um Turbo e espaço para quatro.",
+        "motor": "4.0 V8 biturbo",
+        "potenciaCv": 550,
+        "torqueNm": 770,
+        "aceleracao": 3.9,
+        "velocidadeMaxima": 286,
+        "cambio": "Tiptronic S, 8 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Central de 12,3\"",
+            "texto": "Tela ampla integrada ao painel."
+          },
+          {
+            "titulo": "Aerofólio adaptativo",
+            "texto": "Sobe em velocidade para dar mais estabilidade."
+          },
+          {
+            "titulo": "Suspensão pneumática",
+            "texto": "Três câmaras para alternar entre conforto e firmeza."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Teto rebaixado",
+            "texto": "Linha de cupê que desce suave até a traseira."
+          },
+          {
+            "titulo": "Teto panorâmico",
+            "texto": "Vidro fixo que ilumina toda a cabine."
+          },
+          {
+            "titulo": "Rodas de 21\"",
+            "texto": "Desenho exclusivo da versão Turbo."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Bancos traseiros individuais",
+            "texto": "Dois lugares atrás com conforto de primeira classe."
+          },
+          {
+            "titulo": "Climatização por zonas",
+            "texto": "Temperatura independente para os ocupantes."
+          },
+          {
+            "titulo": "Som Bose",
+            "texto": "Surround com graves profundos."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios PSCB",
+            "texto": "Discos com revestimento que reduz desgaste e poeira."
+          },
+          {
+            "titulo": "Assistente de faixa",
+            "texto": "Ajuda a manter o carro na trajetória."
+          },
+          {
+            "titulo": "Faróis LED Matrix",
+            "texto": "Facho adaptativo para viagens à noite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "nome": "R8 Coupé",
+      "ano": 2019,
+      "marcaId": "6",
+      "categoriaId": "4",
+      "imagemUrl": "/carros/modelo-7.webp",
+      "modelo3dId": "bf6c88f421af465587ea5e557adb983f",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "modelo3dDistancia": 2.03,
+      "ficha": {
+        "slogan": "Motor central, V10 aspirado e tração quattro: o superesportivo para o dia a dia.",
+        "motor": "5.2 V10 FSI aspirado",
+        "potenciaCv": 620,
+        "torqueNm": 580,
+        "aceleracao": 3.1,
+        "velocidadeMaxima": 331,
+        "cambio": "S tronic, 7 marchas",
+        "tracao": "Integral quattro",
+        "tecnologia": [
+          {
+            "titulo": "Virtual cockpit",
+            "texto": "Painel digital de 12,3\" com mapa na frente do motorista."
+          },
+          {
+            "titulo": "quattro",
+            "texto": "Distribui a força entre os eixos conforme a aderência."
+          },
+          {
+            "titulo": "Modo Performance",
+            "texto": "Programas para neve, piso molhado e seco."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Sideblades",
+            "texto": "As entradas de ar laterais que marcam o R8."
+          },
+          {
+            "titulo": "Grade single frame",
+            "texto": "Mais larga e baixa, com recortes agressivos."
+          },
+          {
+            "titulo": "Motor à mostra",
+            "texto": "O V10 aparece pelo vidro traseiro."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Bancos esportivos",
+            "texto": "Couro e ajuste elétrico para longas viagens."
+          },
+          {
+            "titulo": "Som Bang & Olufsen",
+            "texto": "Alto-falantes até nos encostos de cabeça."
+          },
+          {
+            "titulo": "Volante com satélites",
+            "texto": "Partida e modos de condução na ponta dos dedos."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de carbono-cerâmica",
+            "texto": "Frenagem forte e constante, volta após volta."
+          },
+          {
+            "titulo": "Audi Space Frame",
+            "texto": "Estrutura de alumínio e fibra de carbono."
+          },
+          {
+            "titulo": "Controle ESC",
+            "texto": "Com modo esportivo para quem conhece o carro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "nome": "F8 Tributo",
+      "ano": 2019,
+      "marcaId": "7",
+      "categoriaId": "4",
+      "modelo3dId": "17f50b26310847b1a1e701edc0598ba4",
+      "modelo3dCredito": "outpiston (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-8.webp",
+      "modelo3dDistancia": 1.99,
+      "ficha": {
+        "slogan": "A homenagem da Ferrari ao seu V8 mais premiado.",
+        "motor": "3.9 V8 biturbo, central-traseiro",
+        "potenciaCv": 720,
+        "torqueNm": 770,
+        "aceleracao": 2.9,
+        "velocidadeMaxima": 340,
+        "cambio": "F1 de dupla embreagem, 7 marchas",
+        "tracao": "Traseira",
+        "tecnologia": [
+          {
+            "titulo": "Manettino",
+            "texto": "O seletor no volante muda o caráter do carro sem tirar as mãos dele."
+          },
+          {
+            "titulo": "Side Slip Control",
+            "texto": "Controla o ângulo da traseira nas saídas de curva."
+          },
+          {
+            "titulo": "Ferrari Dynamic Enhancer",
+            "texto": "Ajusta a pressão dos freios para ajudar a equilibrar o carro."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "S-Duct",
+            "texto": "Um duto na dianteira usa o ar para pressionar o carro no asfalto."
+          },
+          {
+            "titulo": "Tampa em Lexan",
+            "texto": "Cobertura transparente inspirada na F40 deixa o V8 à mostra."
+          },
+          {
+            "titulo": "Quatro lanternas",
+            "texto": "A traseira resgata a assinatura clássica dos V8 da marca."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Painel voltado ao piloto",
+            "texto": "Comandos principais concentrados no volante."
+          },
+          {
+            "titulo": "Tela do passageiro",
+            "texto": "Um visor opcional mostra velocidade e giro a quem vai ao lado."
+          },
+          {
+            "titulo": "Cabine de dois lugares",
+            "texto": "Posição baixa e boa visibilidade para a frente."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de carbono-cerâmica",
+            "texto": "Feitos para suportar frenagens fortes em sequência."
+          },
+          {
+            "titulo": "ABS Performance",
+            "texto": "Calibrado para frear forte sem perder o controle."
+          },
+          {
+            "titulo": "Controle de estabilidade",
+            "texto": "Atua conforme o modo escolhido no Manettino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "nome": "720S",
+      "ano": 2017,
+      "marcaId": "8",
+      "categoriaId": "4",
+      "modelo3dId": "56dff31093154a788f103fa39be90dc2",
+      "modelo3dCredito": "outpiston (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-9.webp",
+      "modelo3dDistancia": 1.86,
+      "ficha": {
+        "slogan": "Fibra de carbono, portas que sobem e 720 cv.",
+        "motor": "4.0 V8 biturbo, central-traseiro",
+        "potenciaCv": 720,
+        "torqueNm": 770,
+        "aceleracao": 2.9,
+        "velocidadeMaxima": 341,
+        "cambio": "Dupla embreagem, 7 marchas",
+        "tracao": "Traseira",
+        "tecnologia": [
+          {
+            "titulo": "Proactive Chassis Control II",
+            "texto": "Suspensão hidráulica interligada que dispensa barras estabilizadoras."
+          },
+          {
+            "titulo": "Painel retrátil",
+            "texto": "A tela de instrumentos gira e vira um visor fino no modo esportivo."
+          },
+          {
+            "titulo": "Variable Drift Control",
+            "texto": "Ajuste do quanto a traseira pode escorregar."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Portas diedrais",
+            "texto": "Abrem para a frente e para cima, levando parte do teto."
+          },
+          {
+            "titulo": "Faróis vazados",
+            "texto": "As cavidades dos faróis também conduzem o ar."
+          },
+          {
+            "titulo": "Aerofólio ativo",
+            "texto": "Sobe para dar estabilidade e ajuda nas frenagens."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Cabine envidraçada",
+            "texto": "Colunas finas e vidros amplos dão visão ampla ao redor."
+          },
+          {
+            "titulo": "Porta-malas dianteiro",
+            "texto": "Espaço extra para bagagem sob o capô."
+          },
+          {
+            "titulo": "Modo Comfort",
+            "texto": "A suspensão fica macia para rodar no dia a dia."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Monocage II",
+            "texto": "Célula central de fibra de carbono, leve e muito rígida."
+          },
+          {
+            "titulo": "Freios de carbono-cerâmica",
+            "texto": "Resistentes ao calor em uso intenso."
+          },
+          {
+            "titulo": "Frenagem aerodinâmica",
+            "texto": "O aerofólio se levanta para ajudar a parar o carro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "nome": "Vantage",
+      "ano": 2019,
+      "marcaId": "9",
+      "categoriaId": "5",
+      "modelo3dId": "9237b1748bdf4d8d9194ada0981b84a8",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-10.webp",
+      "modelo3dDistancia": 2.16,
+      "ficha": {
+        "slogan": "Elegância britânica com temperamento esportivo.",
+        "motor": "4.0 V8 biturbo",
+        "potenciaCv": 510,
+        "torqueNm": 685,
+        "aceleracao": 3.6,
+        "velocidadeMaxima": 314,
+        "cambio": "Automático ZF, 8 marchas",
+        "tracao": "Traseira",
+        "tecnologia": [
+          {
+            "titulo": "Diferencial eletrônico",
+            "texto": "Distribui a força entre as rodas traseiras em instantes."
+          },
+          {
+            "titulo": "Amortecimento adaptativo",
+            "texto": "Três níveis de firmeza à escolha do motorista."
+          },
+          {
+            "titulo": "Vetorização de torque",
+            "texto": "Ajuda o carro a apontar para dentro da curva."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Grade baixa e larga",
+            "texto": "Uma leitura moderna da grade clássica da marca."
+          },
+          {
+            "titulo": "Lanterna em linha única",
+            "texto": "Um filete de luz acompanha toda a traseira."
+          },
+          {
+            "titulo": "Balanços curtos",
+            "texto": "Rodas nas extremidades e postura musculosa."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Acabamento artesanal",
+            "texto": "Couro e Alcantara na cabine."
+          },
+          {
+            "titulo": "Bancos esportivos",
+            "texto": "Bom apoio lateral, pensados para viagens."
+          },
+          {
+            "titulo": "Central multimídia",
+            "texto": "Navegação e conexão com o celular."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Carroceria de alumínio",
+            "texto": "Estrutura colada, leve e rígida."
+          },
+          {
+            "titulo": "Freios ventilados",
+            "texto": "Discos grandes nas quatro rodas."
+          },
+          {
+            "titulo": "Controle de estabilidade",
+            "texto": "Com calibração para uso esportivo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "nome": "Continental GT Speed",
+      "ano": 2021,
+      "marcaId": "10",
+      "categoriaId": "5",
+      "modelo3dId": "6fe37b55f57a49f999dd95d4b915e117",
+      "modelo3dCredito": "outpiston (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-11.webp",
+      "modelo3dDistancia": 2.5,
+      "ficha": {
+        "slogan": "Doze cilindros para cruzar o país em silêncio.",
+        "motor": "6.0 W12 biturbo",
+        "potenciaCv": 659,
+        "torqueNm": 900,
+        "aceleracao": 3.6,
+        "velocidadeMaxima": 335,
+        "cambio": "Dupla embreagem, 8 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Esterçamento nas quatro rodas",
+            "texto": "Mais agilidade na cidade e estabilidade na estrada."
+          },
+          {
+            "titulo": "Bentley Dynamic Ride",
+            "texto": "Sistema de 48 V que reduz a inclinação da carroceria."
+          },
+          {
+            "titulo": "Diferencial eletrônico",
+            "texto": "Melhora a tração do eixo traseiro nas curvas."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Grades escurecidas",
+            "texto": "Acabamento exclusivo da versão Speed."
+          },
+          {
+            "titulo": "Rodas de 22\"",
+            "texto": "Desenho próprio da versão Speed."
+          },
+          {
+            "titulo": "Faróis lapidados",
+            "texto": "O interior lembra um copo de cristal."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Tela rotativa",
+            "texto": "Opcional: gira para mostrar a central, três relógios ou só a madeira."
+          },
+          {
+            "titulo": "Couro trabalhado",
+            "texto": "Costuras em losango nos bancos e portas."
+          },
+          {
+            "titulo": "Suspensão a ar",
+            "texto": "Câmaras de ar de grande volume filtram o piso."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de alto desempenho",
+            "texto": "Com opção de discos de carbono-cerâmica."
+          },
+          {
+            "titulo": "Tração integral ativa",
+            "texto": "Envia força ao eixo que mais precisa."
+          },
+          {
+            "titulo": "Assistentes de direção",
+            "texto": "Pacotes de apoio para cidade e estrada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "nome": "AMG G 63",
+      "ano": 2025,
+      "marcaId": "3",
+      "categoriaId": "2",
+      "modelo3dId": "f583b5bfc17346c08573dc4f1edebefe",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-12.webp",
+      "modelo3dDistancia": 2.06,
+      "ficha": {
+        "slogan": "O ícone quadrado que sobe montanha e para o trânsito.",
+        "motor": "4.0 V8 biturbo híbrido leve",
+        "potenciaCv": 585,
+        "torqueNm": 850,
+        "aceleracao": 4.4,
+        "velocidadeMaxima": 220,
+        "cambio": "AMG Speedshift, 9 marchas",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Sistema de 48 V",
+            "texto": "Um motor elétrico de apoio suaviza as respostas."
+          },
+          {
+            "titulo": "Três bloqueios de diferencial",
+            "texto": "Para sair de terrenos muito difíceis."
+          },
+          {
+            "titulo": "Central MBUX",
+            "texto": "Duas telas lado a lado e comandos por voz."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Grade Panamericana",
+            "texto": "Barras verticais que identificam a linha AMG."
+          },
+          {
+            "titulo": "Saídas laterais de escape",
+            "texto": "Aparecem à frente das rodas traseiras."
+          },
+          {
+            "titulo": "Estepe na porta traseira",
+            "texto": "Um clássico do Classe G que continua lá."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Posição de dirigir alta",
+            "texto": "Visão privilegiada de tudo em volta."
+          },
+          {
+            "titulo": "Bancos em couro",
+            "texto": "Acabamento de alto padrão em toda a cabine."
+          },
+          {
+            "titulo": "Acesso sem chave",
+            "texto": "Maçanetas clássicas com abertura por aproximação."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Chassi robusto",
+            "texto": "Estrutura própria para uso fora de estrada."
+          },
+          {
+            "titulo": "Assistente de frenagem",
+            "texto": "Alerta e freia diante do risco de colisão."
+          },
+          {
+            "titulo": "Câmeras de manobra",
+            "texto": "Ajudam a estacionar um carro desse porte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "nome": "Taycan Turbo S",
+      "ano": 2020,
+      "marcaId": "1",
+      "categoriaId": "6",
+      "modelo3dId": "3657f54c69c242f09fae93104bb20120",
+      "modelo3dCredito": "outpiston (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-13.webp",
+      "modelo3dDistancia": 2.3,
+      "ficha": {
+        "slogan": "Elétrico da primeira à última curva, Porsche em todas.",
+        "motor": "Dois motores elétricos",
+        "potenciaCv": 761,
+        "torqueNm": 1050,
+        "aceleracao": 2.8,
+        "velocidadeMaxima": 260,
+        "cambio": "1 marcha na frente, 2 atrás",
+        "tracao": "Integral",
+        "tecnologia": [
+          {
+            "titulo": "Arquitetura de 800 V",
+            "texto": "Permite recargas muito rápidas em estações compatíveis."
+          },
+          {
+            "titulo": "Launch Control",
+            "texto": "Libera os 761 cv por alguns instantes na largada."
+          },
+          {
+            "titulo": "Painel curvo de 16,8\"",
+            "texto": "Instrumentos totalmente digitais, sem cobertura."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Faróis de quatro pontos",
+            "texto": "A assinatura luminosa dos Porsche atuais."
+          },
+          {
+            "titulo": "Teto em curva contínua",
+            "texto": "Silhueta de esportivo com quatro portas."
+          },
+          {
+            "titulo": "Aerodinâmica ativa",
+            "texto": "Entradas de ar e aerofólio se ajustam sozinhos."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Rodar silencioso",
+            "texto": "Sem motor a combustão, a cabine fica tranquila."
+          },
+          {
+            "titulo": "Suspensão a ar",
+            "texto": "Três câmaras que se adaptam ao piso."
+          },
+          {
+            "titulo": "Dois porta-malas",
+            "texto": "Um na frente e outro atrás."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios de carbono-cerâmica",
+            "texto": "Trabalham junto com a frenagem regenerativa."
+          },
+          {
+            "titulo": "Bateria no assoalho",
+            "texto": "Baixa o centro de gravidade do carro."
+          },
+          {
+            "titulo": "Assistente de frenagem",
+            "texto": "Monitora o trânsito à frente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "nome": "M5 Competition",
+      "ano": 2021,
+      "marcaId": "2",
+      "categoriaId": "3",
+      "modelo3dId": "29a4c13761cb40e6a050871bd40a0963",
+      "modelo3dCredito": "ddiaz-design (CC BY-NC-SA)",
+      "imagemUrl": "/carros/modelo-14.webp",
+      "modelo3dDistancia": 2.19,
+      "ficha": {
+        "slogan": "Sedã de executivo, aceleração de superesportivo.",
+        "motor": "4.4 V8 biturbo",
+        "potenciaCv": 625,
+        "torqueNm": 750,
+        "aceleracao": 3.3,
+        "velocidadeMaxima": 250,
+        "cambio": "M Steptronic, 8 marchas",
+        "tracao": "Integral M xDrive",
+        "tecnologia": [
+          {
+            "titulo": "M xDrive",
+            "texto": "Tração integral que também permite usar só as rodas traseiras."
+          },
+          {
+            "titulo": "Tela de 12,3\"",
+            "texto": "Central ampla integrada ao painel digital."
+          },
+          {
+            "titulo": "Botões M1 e M2",
+            "texto": "Guardam dois ajustes completos no volante."
+          }
+        ],
+        "design": [
+          {
+            "titulo": "Detalhes em preto brilhante",
+            "texto": "Marca visual da versão Competition."
+          },
+          {
+            "titulo": "Quatro saídas de escape",
+            "texto": "Ronco e visual à altura do V8."
+          },
+          {
+            "titulo": "Teto de fibra de carbono",
+            "texto": "Reduz o peso no ponto mais alto do carro."
+          }
+        ],
+        "conforto": [
+          {
+            "titulo": "Espaço para a família",
+            "texto": "Quatro portas e porta-malas de sedã."
+          },
+          {
+            "titulo": "Bancos esportivos M",
+            "texto": "Conforto em viagem e apoio nas curvas."
+          },
+          {
+            "titulo": "Modo Comfort",
+            "texto": "Deixa a suspensão mais macia no dia a dia."
+          }
+        ],
+        "seguranca": [
+          {
+            "titulo": "Freios M Compound",
+            "texto": "Discos grandes e resistentes ao uso intenso."
+          },
+          {
+            "titulo": "Controle de estabilidade",
+            "texto": "Com modo esportivo M Dynamic."
+          },
+          {
+            "titulo": "Assistentes de direção",
+            "texto": "Alertas de faixa e de colisão."
+          }
+        ]
+      }
+    }
+  ],
+  "veiculos": [
+    {
+      "id": "1",
+      "chassi": "WP0ZZZ99ZRS123451",
+      "placa": "ABC1D23",
+      "anoFabricacao": 2025,
+      "cor": "Amarelo Racing",
+      "kmRodado": 15000,
+      "modeloId": "1"
+    },
+    {
+      "id": "2",
+      "chassi": "WBS43AZ09RCP21734",
+      "placa": "BRA2E19",
+      "anoFabricacao": 2025,
+      "cor": "Azul Portimão",
+      "kmRodado": 22340,
+      "modeloId": "2"
+    },
+    {
+      "id": "3",
+      "chassi": "W1K6G7GB4RA612847",
+      "placa": "RIO4F56",
+      "anoFabricacao": 2020,
+      "cor": "Prata Iridium",
+      "kmRodado": 8900,
+      "modeloId": "3"
+    },
+    {
+      "id": "4",
+      "chassi": "SALWA2BE5RA090452",
+      "placa": "SPX7G89",
+      "anoFabricacao": 2022,
+      "cor": "Vermelho Firenze",
+      "kmRodado": 31200,
+      "modeloId": "4"
+    },
+    {
+      "id": "5",
+      "chassi": "ZHWUF4ZF6RLA08833",
+      "placa": "QWE3R45",
+      "anoFabricacao": 2021,
+      "cor": "Viola Pasifae",
+      "kmRodado": 41000,
+      "modeloId": "5"
+    },
+    {
+      "id": "6",
+      "chassi": "WP1ZZZ9YZRDA29176",
+      "placa": "MGT5H67",
+      "anoFabricacao": 2020,
+      "cor": "Laranja Lava",
+      "kmRodado": 12750,
+      "modeloId": "6"
+    },
+    {
+      "id": "7",
+      "chassi": "WUAKBAFX5K7901234",
+      "placa": "AUD8R19",
+      "anoFabricacao": 2019,
+      "cor": "Cinza Kemora",
+      "kmRodado": 18600,
+      "modeloId": "7"
+    },
+    {
+      "id": "8",
+      "chassi": "ZFF92LLA8L0251947",
+      "placa": "FER8T20",
+      "anoFabricacao": 2020,
+      "cor": "Branco Avus",
+      "kmRodado": 7300,
+      "modeloId": "8"
+    },
+    {
+      "id": "9",
+      "chassi": "SBM14DCA3HW000512",
+      "placa": "MCL7S20",
+      "anoFabricacao": 2017,
+      "cor": "Preto Onyx",
+      "kmRodado": 16450,
+      "modeloId": "9"
+    },
+    {
+      "id": "10",
+      "chassi": "SCFSMGAW3KGN01587",
+      "placa": "AMV5V19",
+      "anoFabricacao": 2019,
+      "cor": "Cinza Grafite",
+      "kmRodado": 13800,
+      "modeloId": "10"
+    },
+    {
+      "id": "11",
+      "chassi": "SCBCG2ZG7MC083641",
+      "placa": "BEN6G21",
+      "anoFabricacao": 2021,
+      "cor": "Cinza Titânio",
+      "kmRodado": 11200,
+      "modeloId": "11"
+    },
+    {
+      "id": "12",
+      "chassi": "W1NWH5AB9SX026378",
+      "placa": "GEE6A25",
+      "anoFabricacao": 2025,
+      "cor": "Azul Vibrante",
+      "kmRodado": 2900,
+      "modeloId": "12"
+    },
+    {
+      "id": "13",
+      "chassi": "WP0ZZZY1ZLSA70426",
+      "placa": "TAY7S20",
+      "anoFabricacao": 2020,
+      "cor": "Vermelho Carmim",
+      "kmRodado": 21700,
+      "modeloId": "13"
+    },
+    {
+      "id": "14",
+      "chassi": "WBS83CH06MCF49173",
+      "placa": "BMW5M21",
+      "anoFabricacao": 2021,
+      "cor": "Vermelho Imola",
+      "kmRodado": 19300,
+      "modeloId": "14"
+    }
+  ],
+  "manutencoes": [
+    {
+      "id": "1",
+      "data": "2026-11-24",
+      "descricao": "Troca dos discos de freio de carbono-cerâmica",
+      "valor": 18400,
+      "veiculoId": "5",
+      "emAndamento": true
+    },
+    {
+      "id": "2",
+      "data": "2026-09-15",
+      "descricao": "Revisão programada e troca de óleo Mobil 1",
+      "valor": 3200,
+      "veiculoId": "1",
+      "emAndamento": false
+    },
+    {
+      "id": "3",
+      "data": "2026-03-02",
+      "descricao": "Polimento técnico e vitrificação da pintura",
+      "valor": 2650,
+      "veiculoId": "1",
+      "emAndamento": false
+    },
+    {
+      "id": "4",
+      "data": "2026-10-05",
+      "descricao": "Substituição dos pneus Pirelli P Zero",
+      "valor": 9800,
+      "veiculoId": "4",
+      "emAndamento": false
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Ana Beatriz Souza",
+      "cpf": "123.456.789-09",
+      "cnh": "04512378901",
+      "validadeCnh": "2029-05-18",
+      "telefone": "(11) 98765-4321",
+      "email": "ana.souza@email.com",
+      "endereco": "Rua Oscar Freire, 1200 — Jardins, São Paulo/SP"
+    },
+    {
+      "id": "2",
+      "nome": "Carlos Eduardo Lima",
+      "cpf": "987.654.321-00",
+      "cnh": "07894561230",
+      "validadeCnh": "2027-11-02",
+      "telefone": "(21) 99876-1122",
+      "email": "carlos.lima@email.com",
+      "endereco": "Av. Delfim Moreira, 800 — Leblon, Rio de Janeiro/RJ"
+    },
+    {
+      "id": "3",
+      "nome": "Mariana Costa Ferreira",
+      "cpf": "456.123.789-55",
+      "cnh": "03216549870",
+      "validadeCnh": "2030-02-25",
+      "telefone": "(31) 98123-4567",
+      "email": "mariana.ferreira@email.com",
+      "endereco": "Rua Alagoas, 845 — Savassi, Belo Horizonte/MG"
+    },
+    {
+      "id": "4",
+      "nome": "João Pedro Almeida",
+      "cpf": "321.654.987-91",
+      "cnh": "06549873210",
+      "validadeCnh": "2025-08-10",
+      "telefone": "(41) 99654-7788",
+      "email": "joao.almeida@email.com",
+      "endereco": "Rua Comendador Araújo, 300 — Batel, Curitiba/PR"
+    },
+    {
+      "id": "5",
+      "nome": "Fernanda Ribeiro Santos",
+      "cpf": "741.852.963-55",
+      "cnh": "09871236540",
+      "validadeCnh": "2028-07-14",
+      "telefone": "(51) 98444-3210",
+      "email": "fernanda.santos@email.com",
+      "endereco": "Rua Padre Chagas, 150 — Moinhos de Vento, Porto Alegre/RS"
+    }
+  ],
+  "locacoes": [
+    {
+      "id": "1",
+      "dataRetirada": "2026-11-10T09:00",
+      "dataDevolucaoPrevista": "2026-11-13T09:00",
+      "dataDevolucaoReal": "2026-11-13T08:30",
+      "kmRetirada": 8450,
+      "kmDevolucao": 8900,
+      "valorTotal": 2670,
+      "status": "FINALIZADA",
+      "clienteId": "1",
+      "veiculoId": "3"
+    },
+    {
+      "id": "2",
+      "dataRetirada": "2026-11-24T10:00",
+      "dataDevolucaoPrevista": "2026-11-28T10:00",
+      "kmRetirada": 31200,
+      "valorTotal": 5800,
+      "status": "ABERTA",
+      "clienteId": "2",
+      "veiculoId": "4"
+    },
+    {
+      "id": "3",
+      "dataRetirada": "2026-11-20T14:00",
+      "dataDevolucaoPrevista": "2026-11-25T14:00",
+      "kmRetirada": 22340,
+      "valorTotal": 9450,
+      "status": "ABERTA",
+      "clienteId": "3",
+      "veiculoId": "2"
+    },
+    {
+      "id": "4",
+      "dataRetirada": "2026-11-05T09:00",
+      "dataDevolucaoPrevista": "2026-11-07T09:00",
+      "kmRetirada": 12750,
+      "valorTotal": 2900,
+      "status": "CANCELADA",
+      "clienteId": "5",
+      "veiculoId": "6"
+    },
+    {
+      "id": "5",
+      "dataRetirada": "2026-11-14T08:00",
+      "dataDevolucaoPrevista": "2026-11-17T08:00",
+      "dataDevolucaoReal": "2026-11-18T10:00",
+      "kmRetirada": 14380,
+      "kmDevolucao": 15000,
+      "valorTotal": 9450,
+      "status": "FINALIZADA",
+      "clienteId": "5",
+      "veiculoId": "1"
+    }
+  ],
+  "contratos": [
+    {
+      "id": "1",
+      "numero": "CTR-2026-000101",
+      "dataEmissao": "2026-11-10",
+      "termos": "1. O LOCATÁRIO declara receber o veículo em perfeitas condições de uso, conforme a vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível da retirada.\n3. Diárias excedentes serão cobradas conforme o valor da categoria do veículo.\n4. Multas, avarias e franquia de seguro são de responsabilidade do LOCATÁRIO durante a locação.\n5. É proibido sublocar o veículo ou utilizá-lo para fins ilícitos.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "numero": "CTR-2026-000102",
+      "dataEmissao": "2026-11-24",
+      "termos": "1. O LOCATÁRIO declara receber o veículo em perfeitas condições de uso, conforme a vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível da retirada.\n3. Diárias excedentes serão cobradas conforme o valor da categoria do veículo.\n4. Multas, avarias e franquia de seguro são de responsabilidade do LOCATÁRIO durante a locação.\n5. É proibido sublocar o veículo ou utilizá-lo para fins ilícitos.",
+      "locacaoId": "2"
+    },
+    {
+      "id": "3",
+      "numero": "CTR-2026-000103",
+      "dataEmissao": "2026-11-20",
+      "termos": "1. O LOCATÁRIO declara receber o veículo em perfeitas condições de uso, conforme a vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível da retirada.\n3. Diárias excedentes serão cobradas conforme o valor da categoria do veículo.\n4. Multas, avarias e franquia de seguro são de responsabilidade do LOCATÁRIO durante a locação.\n5. É proibido sublocar o veículo ou utilizá-lo para fins ilícitos.",
+      "locacaoId": "3"
+    },
+    {
+      "id": "4",
+      "numero": "CTR-2026-000104",
+      "dataEmissao": "2026-11-05",
+      "termos": "1. O LOCATÁRIO declara receber o veículo em perfeitas condições de uso, conforme a vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível da retirada.\n3. Diárias excedentes serão cobradas conforme o valor da categoria do veículo.\n4. Multas, avarias e franquia de seguro são de responsabilidade do LOCATÁRIO durante a locação.\n5. É proibido sublocar o veículo ou utilizá-lo para fins ilícitos.",
+      "locacaoId": "4"
+    },
+    {
+      "id": "5",
+      "numero": "CTR-2026-000105",
+      "dataEmissao": "2026-11-14",
+      "termos": "1. O LOCATÁRIO declara receber o veículo em perfeitas condições de uso, conforme a vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível da retirada.\n3. Diárias excedentes serão cobradas conforme o valor da categoria do veículo.\n4. Multas, avarias e franquia de seguro são de responsabilidade do LOCATÁRIO durante a locação.\n5. É proibido sublocar o veículo ou utilizá-lo para fins ilícitos.",
+      "locacaoId": "5"
+    }
+  ],
+  "vistorias": [
+    {
+      "id": "1",
+      "tipo": "RETIRADA",
+      "data": "2026-11-10T09:00",
+      "km": 8450,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Veículo higienizado, sem avarias aparentes.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "tipo": "DEVOLUCAO",
+      "data": "2026-11-13T08:30",
+      "km": 8900,
+      "nivelCombustivel": "3/4",
+      "observacoes": "Leve marca na roda traseira direita, já registrada.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "tipo": "RETIRADA",
+      "data": "2026-11-24T10:00",
+      "km": 31200,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Pneus novos. Kit de emergência conferido.",
+      "locacaoId": "2"
+    },
+    {
+      "id": "4",
+      "tipo": "RETIRADA",
+      "data": "2026-11-20T14:00",
+      "km": 22340,
+      "nivelCombustivel": "1/2",
+      "observacoes": "Pequeno risco no para-choque dianteiro.",
+      "locacaoId": "3"
+    },
+    {
+      "id": "5",
+      "tipo": "RETIRADA",
+      "data": "2026-11-05T09:00",
+      "km": 12750,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "",
+      "locacaoId": "4"
+    },
+    {
+      "id": "6",
+      "tipo": "RETIRADA",
+      "data": "2026-11-14T08:00",
+      "km": 14380,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Sem observações.",
+      "locacaoId": "5"
+    },
+    {
+      "id": "7",
+      "tipo": "DEVOLUCAO",
+      "data": "2026-11-18T10:00",
+      "km": 15000,
+      "nivelCombustivel": "1/2",
+      "observacoes": "Devolvido com um dia de atraso.",
+      "locacaoId": "5"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "1",
+      "data": "2026-11-10T09:05",
+      "valor": 1000,
+      "forma": "PIX",
+      "status": "PAGO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "data": "2026-11-13T08:40",
+      "valor": 1670,
+      "forma": "CARTAO_CREDITO",
+      "status": "PAGO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "data": "2026-11-24T10:10",
+      "valor": 2000,
+      "forma": "PIX",
+      "status": "PAGO",
+      "locacaoId": "2"
+    },
+    {
+      "id": "4",
+      "data": "2026-11-20T14:10",
+      "valor": 9450,
+      "forma": "CARTAO_CREDITO",
+      "status": "PENDENTE",
+      "locacaoId": "3"
+    },
+    {
+      "id": "5",
+      "data": "2026-11-14T08:05",
+      "valor": 5000,
+      "forma": "PIX",
+      "status": "PAGO",
+      "locacaoId": "5"
+    }
+  ],
+  "notasFiscais": [
+    {
+      "id": "1",
+      "numero": "000000001",
+      "serie": "1",
+      "dataEmissao": "2026-11-13",
+      "valor": 2670,
+      "locacaoId": "1"
+    }
+  ]
+}
