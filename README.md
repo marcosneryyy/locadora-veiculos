@@ -1,6 +1,6 @@
 # Sun7 Motors — Sistema de Locação de Carros de Luxo
 
-**Aluno(s):** _Seu Nome Sobrenome_ <!-- preencha antes de entregar -->
+**Aluno(s):** Marcos Nery
 
 Aplicação web em **React + TypeScript** para gerenciar uma locadora de carros de luxo (Porsche, Ferrari, McLaren, Lamborghini, Bentley...): frota (marcas, categorias, modelos, veículos e manutenções), clientes e todo o ciclo da locação, com contrato, vistorias de retirada e devolução, pagamentos e nota fiscal. A API REST é simulada com **JSON Server** e a interface usa **Bootstrap 5** com tema próprio.
 
