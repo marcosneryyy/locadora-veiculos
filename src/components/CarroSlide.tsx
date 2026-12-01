@@ -11,7 +11,7 @@ interface CarroSlideProps {
   total: number;
 }
 
-/** Card grande da galeria horizontal da frota: render do carro, nome e diária. */
+/** Card grande da galeria horizontal da frota: foto do carro, nome e diária. */
 export function CarroSlide({ item, numero, total }: CarroSlideProps) {
   const navigate = useNavigate();
   const { veiculo, modelo, marca, categoria, situacao } = item;

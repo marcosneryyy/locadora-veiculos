@@ -67,7 +67,7 @@ export function Home() {
   const atrasadas = abertas.filter((l) => locacaoAtrasada(l));
   const recebido = totalPago(pagamentos);
 
-  // destaque: o carro disponível de maior diária (e mais potente) que tenha 3D ou render
+  // destaque: o carro disponível de maior diária (e mais potente) que tenha 3D ou imagem
   const destaque =
     [...disponiveis].filter((f) => f.modelo?.modelo3dId || f.modelo?.imagemUrl).sort(porPrestigio)[0] ??
     frota.find((f) => f.modelo?.imagemUrl);

@@ -886,6 +886,7 @@
 
 .carro-slide-foto {
   display: grid;
+  grid-template-rows: minmax(0, 1fr); /* a foto nunca passa da altura da moldura */
   place-items: center;
   aspect-ratio: 16 / 10;
   max-height: 29vh;
@@ -1344,7 +1345,7 @@
   font-weight: 500;
 }
 
-/* moldura de "fotografia": zoom guiado pela rolagem sobre o render */
+/* moldura de "fotografia": zoom guiado pela rolagem */
 .motor-imagem,
 .capitulo-imagem {
   position: relative;

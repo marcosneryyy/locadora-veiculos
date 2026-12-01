@@ -128,7 +128,7 @@ export function ModeloForm() {
                     type="url"
                     placeholder="https://..."
                     value={modelo.imagemUrl ?? ""}
-                    hint="Opcional. Use um render sem fundo (PNG ou WebP transparente), ex.: /carros/modelo-1.webp"
+                    hint="Opcional. Use uma foto sem fundo (PNG ou WebP transparente), ex.: /carros/modelo-1.webp"
                     onChange={(v) => alterar("imagemUrl", v.trim())}
                   />
                 </div>

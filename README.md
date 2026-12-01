@@ -44,7 +44,7 @@ Para restaurar os dados de exemplo originais: `npm run reset-db`.
 ### Consultas (RF14–RF16)
 - Lista de locações com filtro por **status** (abas) e por **cliente**.
 - **Detalhe da locação** com linha do tempo, cliente, veículo, contrato, vistorias, pagamentos e nota fiscal.
-- Lista de veículos (frota) com o render 3D do carro e a situação de cada um: **Disponível**, **Locado** ou **Em manutenção**.
+- Lista de veículos (frota) com a foto real do carro, sem fundo, e a situação de cada um: **Disponível**, **Locado** ou **Em manutenção**.
 - **Detalhes do carro**: **modelo 3D interativo** (girar e dar zoom), ficha técnica, preço da diária, botão "Alugar agora" (já abre a locação com o carro escolhido), histórico de locações e de manutenções.
 - **Início**: apresentação conduzida pela rolagem (abertura, showroom 3D, serviços, números ao vivo e galeria da frota), seguida das próximas devoluções e locações recentes.
 - **Página de cada carro** (`/veiculos/:id`): apresentação de catálogo com abertura, modelo 3D, ficha técnica em capítulos (motorização, desempenho, tecnologia, design, conforto e segurança), chamada para alugar e o histórico de locações e manutenções.
@@ -52,7 +52,7 @@ Para restaurar os dados de exemplo originais: `npm run reset-db`.
 ### Interface
 - **Modo claro e escuro**: botão de lua/sol no menu. A escolha fica salva no navegador; na primeira visita segue o tema do sistema operacional.
 - **Modelos 3D** (Sketchfab), com fundo transparente: o carro "flutua" sobre a página. Aparecem no destaque do início e na página de cada carro.
-- **Renders 3D sem fundo** (`public/carros/*.webp`): imagens geradas a partir dos próprios modelos 3D, usadas na vitrine, nas listas e na locação. São 14 carros, com 30 a 65 KB cada um, e carregam na hora.
+- **Fotos reais sem fundo** (`public/carros/*.webp`): usadas na vitrine, nas listas, na locação e na página do carro. São 14 fotos recortadas, com 64 a 143 KB cada uma, guardadas no próprio projeto. Os créditos estão no rodapé do site e neste README.
 - **Otimização do 3D**: modelos leves (até cerca de 120 mil polígonos), renderização a 70% da resolução ampliada por CSS, texturas limitadas a 1024 px, carregamento só quando o visualizador chega perto da tela.
 - **Animações guiadas pela rolagem**: as seções do início e da página do carro ficam presas na tela enquanto a rolagem conduz a cena.
   - Início: o horizonte dourado se abre e as letras SUN7 se montam; o carro sobe com a rolagem; o painel 360° cresce e as frases acendem uma a uma; a luz contorna o eclipse enquanto os serviços surgem; o conta-giros acelera ao redor dos números; a frota anda para o lado; no final, o carro sobe de um piso de luz.
@@ -77,7 +77,7 @@ Para restaurar os dados de exemplo originais: `npm run reset-db`.
 
 > **Observações de modelagem** (campos além do MER):
 > - `Manutencao.emAndamento` (booleano): enquanto for `true`, o veículo aparece como **Em manutenção** e não pode ser locado (RF16).
-> - `Modelo.imagemUrl` (opcional): imagem do carro (render sem fundo), exibida na frota, na vitrine e na locação.
+> - `Modelo.imagemUrl` (opcional): imagem do carro (foto sem fundo), exibida na frota, na vitrine e na locação.
 > - `Modelo.modelo3dId` e `Modelo.modelo3dCredito` (opcionais): id do modelo 3D no Sketchfab (o cadastro aceita o link colado) e o crédito do autor.
 > - `Modelo.modelo3dDistancia` (opcional): distância de câmera em que o carro cabe inteiro durante todo o giro do 3D. Foi medida uma vez para cada modelo; o visualizador só a ajusta à proporção da tela.
 > - `Modelo.ficha` (opcional, `models/FichaTecnica.ts`): ficha técnica usada na página do carro (potência, torque, 0–100 km/h, velocidade máxima, câmbio, tração e os destaques de cada capítulo). Os valores são aproximados e servem só para demonstração; não foram conferidos em fontes oficiais dos fabricantes.
@@ -138,9 +138,30 @@ Os capítulos da página de cada carro usam 70 fotos reais do [Wikimedia Commons
 
 Algumas mostram outra versão ou outro ano do mesmo modelo; quando essa informação é conhecida, ela aparece na legenda (por exemplo, o S 63 no lugar do S 65). As fotos são carregadas do Wikimedia e precisam de internet; se uma falhar, o site mostra a imagem do carro.
 
+### Fotos dos carros sem fundo
+
+As imagens em `public/carros/` foram feitas a partir de fotos do Wikimedia Commons. Alterações em todas: fundo removido, bordas ajustadas, corte e redimensionamento; as demais estão na tabela. As imagens feitas a partir de fotos CC BY-SA seguem a mesma licença da foto original. A coluna "Na foto" mostra a versão ou o ano quando são diferentes do carro cadastrado. A mesma lista está no site, em `/carros/creditos.html`.
+
+| Carro | Na foto | Foto original | Autor | Licença | Outras alterações |
+| --- | --- | --- | --- | --- | --- |
+| Porsche 911 Carrera 4S | 911 Carrera S 2023 | [Porsche 911 Carrera S (992, 2023) (54719517951)](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_%28992,_2023%29_%2854719517951%29.jpg) | Charles from Port Chester, New York | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | placa coberta e sombra do chão removida |
+| BMW M4 Competition | — | [BMW M4 Competition Coupē (G82) front](https://commons.wikimedia.org/wiki/File:BMW_M4_Competition_Coup%C4%93_%28G82%29_front.jpg) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
+| Mercedes-Benz S 65 AMG Coupé | S 63 AMG Coupé 2015 | [2015 Mercedes-Benz S63 AMG Coupe Automatic 5.5 Front](https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_S63_AMG_Coupe_Automatic_5.5_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | etiqueta de preço coberta |
+| Range Rover Sport | ano 2023 | [2023 Range Rover Sport 1](https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Sport_1.jpg) | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
+| Lamborghini Huracán EVO Spyder | ano 2024 | [2024 Lamborghini Huracan EVO Spyder 2](https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Huracan_EVO_Spyder_2.jpg) | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
+| Porsche Cayenne Turbo Coupé | Cayenne S Coupé | [Porsche Cayenne Coupé IAA 2019 JM 0550](https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_IAA_2019_JM_0550.jpg) | Johannes Maximilian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
+| Audi R8 Coupé | R8 V10 Decennium | [Audi R8 V10 Decennium, GIMS 2019, Le Grand-Saconnex (GIMS1180)](https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Decennium,_GIMS_2019,_Le_Grand-Saconnex_%28GIMS1180%29.jpg) | Matti Blume | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
+| Ferrari F8 Tributo | — | [Ferrari F8 at the Pavilion Hotel Kuala Lumpur, Malaysia (DSCF0999)](https://commons.wikimedia.org/wiki/File:Ferrari_F8_at_the_Pavilion_Hotel_Kuala_Lumpur,_Malaysia_%28DSCF0999%29.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
+| McLaren 720S | ano 2018 | [2018 McLaren 720S 3](https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_3.jpg) | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
+| Aston Martin Vantage | — | [Aston Martin Vantage, Paris Motor Show 2018, IMG 0660](https://commons.wikimedia.org/wiki/File:Aston_Martin_Vantage,_Paris_Motor_Show_2018,_IMG_0660.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
+| Bentley Continental GT Speed | — | [Bentley Continental GT Speed (1)](https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed_%281%29.jpg) | Mathious Ier | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | placa coberta e parte do capô retocada |
+| Mercedes-Benz AMG G 63 | ano 2018 | [2018 Mercedes-AMG G63 Shmee150](https://commons.wikimedia.org/wiki/File:2018_Mercedes-AMG_G63_Shmee150.jpg) | MrWalkr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
+| Porsche Taycan Turbo S | Taycan Turbo | [Porsche Taycan IAA 2019 JM 0547](https://commons.wikimedia.org/wiki/File:Porsche_Taycan_IAA_2019_JM_0547.jpg) | Johannes Maximilian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | sombra do chão removida |
+| BMW M5 Competition | — | [BMW M5 Competition (F90) Washington DC Metro Area, USA](https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_%28F90%29_Washington_DC_Metro_Area,_USA.jpg) | OWS Photography | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | — |
+
 ## Créditos dos modelos 3D
 
-Os modelos 3D são do [Sketchfab](https://sketchfab.com), exibidos pelo visualizador oficial. As imagens em `public/carros/` são renders desses mesmos modelos (uso acadêmico, sem fins comerciais).
+Os modelos 3D são do [Sketchfab](https://sketchfab.com), exibidos pelo visualizador oficial.
 
 | Carro | Modelo 3D | Autor | Licença |
 | --- | --- | --- | --- |
@@ -159,4 +180,4 @@ Os modelos 3D são do [Sketchfab](https://sketchfab.com), exibidos pelo visualiz
 | Porsche Taycan Turbo S | [2020 Porsche Taycan Turbo S](https://sketchfab.com/3d-models/3657f54c69c242f09fae93104bb20120) | outpiston | CC BY-NC-SA |
 | BMW M5 Competition | [2021 BMW M5 Competition](https://sketchfab.com/3d-models/29a4c13761cb40e6a050871bd40a0963) | ddiaz-design | CC BY-NC-SA |
 
-O visualizador 3D precisa de internet; cada modelo leva alguns segundos para baixar. Os renders das listas ficam no próprio projeto.
+O visualizador 3D precisa de internet; cada modelo leva alguns segundos para baixar. As fotos sem fundo das listas ficam no próprio projeto.

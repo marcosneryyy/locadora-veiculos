@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
+import { Rodape } from "./components/Rodape";
 import { FundoAnimado } from "./components/FundoAnimado";
 import { Home } from "./pages/Home";
 import { NaoEncontrada } from "./pages/NaoEncontrada";
@@ -74,6 +75,7 @@ export default function App() {
           </Routes>
         </div>
       </main>
+      <Rodape />
     </div>
   );
 }

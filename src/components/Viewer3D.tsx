@@ -9,7 +9,7 @@ interface Viewer3DProps {
   distancia?: number;
   titulo: string;
   credito?: string;
-  /** Imagem (render) mostrada enquanto o 3D carrega, ou se não houver 3D. */
+  /** Imagem do carro mostrada enquanto o 3D carrega, ou se não houver 3D. */
   imagem?: string;
   ratio?: string;
   className?: string;

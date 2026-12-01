@@ -772,10 +772,11 @@ a:hover {
   text-transform: uppercase;
 }
 
-/* "ícone 3D" do carro: render recortado, sem fundo */
+/* imagem do carro: foto real recortada, sem fundo */
 .foto-carro {
   width: 100%;
   display: grid;
+  grid-template-rows: minmax(0, 1fr); /* a foto nunca passa da altura da moldura */
   place-items: center;
   background: transparent;
 }
@@ -791,6 +792,21 @@ a:hover {
   font-size: 2rem;
   color: var(--suave);
   opacity: 0.6;
+}
+
+.rodape {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--suave);
+}
+
+.rodape a {
+  color: inherit;
+  text-underline-offset: 3px;
 }
 
 .miniatura {
