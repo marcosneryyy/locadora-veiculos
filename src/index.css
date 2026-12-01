@@ -142,8 +142,6 @@ a:hover {
 
 /* ---------- Topo (Navbar) ---------- */
 .topo {
-  position: sticky;
-  top: 0;
   z-index: 1030;
 }
 
@@ -168,23 +166,28 @@ a:hover {
   text-transform: uppercase;
 }
 
+/* navbar do Bootstrap com as cores do site, pelas variáveis do próprio Bootstrap */
 .topo-nav {
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-padding-y: 0.8rem;
+  --bs-navbar-color: var(--suave);
+  --bs-navbar-hover-color: var(--texto);
+  --bs-navbar-active-color: var(--texto);
+  --bs-navbar-nav-link-padding-x: 0.8rem;
+  --bs-navbar-brand-padding-y: 0;
+  --bs-navbar-brand-margin-end: 0;
+  --bs-navbar-brand-font-size: 1rem;
+  --bs-navbar-brand-color: var(--texto);
+  --bs-navbar-brand-hover-color: var(--texto);
   background: var(--topo);
   border-bottom: 1px solid var(--borda);
-  padding: 0.8rem 0;
 }
 
 .logo {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  color: var(--texto);
-  white-space: nowrap;
   line-height: 1;
-}
-
-.logo:hover {
-  color: var(--texto);
 }
 
 .logo-marca {
@@ -217,121 +220,115 @@ a:hover {
   margin-top: 0.15rem;
 }
 
-.menu {
-  list-style: none;
+.topo-nav .navbar-nav {
+  --bs-nav-link-padding-y: 0.45rem;
+  --bs-nav-link-font-size: 0.875rem;
+  --bs-nav-link-font-weight: 500;
+  gap: 0.15rem;
+}
+
+.topo-nav .nav-link {
   display: flex;
   align-items: center;
-  gap: 0.15rem;
-  margin: 0;
-  padding: 0;
-}
-
-.menu-link {
-  display: inline-flex;
-  align-items: center;
   gap: 0.3rem;
-  padding: 0.45rem 0.8rem;
-  color: var(--suave);
-  font-size: 0.875rem;
-  font-weight: 500;
-  background: none;
-  border: 0;
   border-radius: 8px;
   position: relative;
-  transition: color 0.15s ease;
 }
 
-.menu-link:hover {
-  color: var(--texto);
-}
-
-.menu-link.active {
-  color: var(--texto);
-}
-
-.menu-link.active::after {
+.topo-nav .nav-link.active::after {
   content: "";
   position: absolute;
   left: 0.8rem;
   right: 0.8rem;
   bottom: 0.1rem;
   height: 1.5px;
+  margin: 0;
+  border: 0;
   background: var(--dourado);
 }
 
-.menu-link .bi-chevron-down {
+/* a seta do Bootstrap dá lugar ao ícone do Bootstrap Icons */
+.topo-nav .dropdown-toggle:not(.active)::after {
+  content: none;
+}
+
+.topo-nav .dropdown-toggle .bi {
   font-size: 0.65rem;
 }
 
-.menu-suspenso {
-  position: relative;
-}
-
-.submenu {
-  position: absolute;
+.topo-nav .dropdown-menu {
+  --bs-dropdown-min-width: 200px;
+  --bs-dropdown-padding-x: 0.4rem;
+  --bs-dropdown-padding-y: 0.4rem;
+  --bs-dropdown-font-size: 0.875rem;
+  --bs-dropdown-bg: var(--cartao);
+  --bs-dropdown-border-color: var(--borda);
+  --bs-dropdown-border-radius: 12px;
+  --bs-dropdown-link-color: var(--texto);
+  --bs-dropdown-link-hover-color: var(--texto);
+  --bs-dropdown-link-hover-bg: var(--cinza);
+  --bs-dropdown-link-active-color: var(--texto);
+  --bs-dropdown-link-active-bg: var(--cinza);
+  --bs-dropdown-item-padding-x: 0.8rem;
+  --bs-dropdown-item-padding-y: 0.55rem;
+  --bs-dropdown-item-border-radius: 8px;
   top: calc(100% + 0.6rem);
   left: 0;
-  min-width: 200px;
-  list-style: none;
-  margin: 0;
-  padding: 0.4rem;
-  background: var(--cartao);
-  border: 1px solid var(--borda);
-  border-radius: 12px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
   animation: entrar 0.15s ease;
 }
 
-.submenu-link {
-  display: block;
-  padding: 0.55rem 0.8rem;
-  border-radius: 8px;
-  color: var(--texto);
-  font-size: 0.875rem;
+/* botão do menu no celular: igual aos outros botões de ícone */
+.topo-nav .navbar-toggler {
+  padding: 0;
+  font-size: var(--bs-btn-font-size);
+  line-height: var(--bs-btn-line-height);
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+  border-radius: var(--bs-btn-border-radius);
 }
 
-.submenu-link:hover,
-.submenu-link.active {
-  background: var(--cinza);
-  color: var(--texto);
+.topo-nav .navbar-toggler:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+.topo-nav .navbar-toggler:focus:not(:focus-visible) {
+  box-shadow: none;
 }
 
 @media (max-width: 991.98px) {
-  .topo-nav {
-    position: relative;
-  }
-  .menu {
-    display: none;
+  /* o menu abre por cima da página, sem mudar a altura do topo */
+  .topo-nav .navbar-collapse {
     position: absolute;
     left: 0;
     right: 0;
     top: 100%;
-    flex-direction: column;
-    align-items: stretch;
     background: var(--cartao);
     border-bottom: 1px solid var(--borda);
     padding: 0.75rem 1.5rem 1rem;
     box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
   }
-  .menu.aberto {
-    display: flex;
+  .topo-nav .navbar-nav {
+    --bs-nav-link-padding-x: 0.5rem;
+    --bs-nav-link-padding-y: 0.75rem;
+    --bs-navbar-active-color: var(--dourado);
   }
-  .menu-link {
+  .topo-nav .nav-link {
     width: 100%;
-    padding: 0.75rem 0.5rem;
   }
-  .menu-link.active::after {
+  .topo-nav .nav-link.active::after {
     display: none;
   }
-  .menu-link.active {
-    color: var(--dourado);
-  }
-  .submenu {
-    position: static;
+  .topo-nav .dropdown-menu {
+    --bs-dropdown-bg: transparent;
+    --bs-dropdown-border-width: 0;
+    --bs-dropdown-padding-x: 0;
+    --bs-dropdown-padding-y: 0;
+    padding-left: 0.75rem;
     box-shadow: none;
-    border: 0;
-    padding: 0 0 0 0.75rem;
-    background: transparent;
   }
 }
 
@@ -1593,11 +1590,11 @@ a:hover {
 }
 
 /* sublinhado dourado do menu deslizando */
-.menu-link::after {
+.topo-nav .nav-link::after {
   transform-origin: left;
 }
 
-.menu-link.active::after {
+.topo-nav .nav-link.active::after {
   animation: sublinhar 0.4s var(--ease);
 }
 
