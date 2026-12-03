@@ -144,7 +144,7 @@ As imagens em `public/carros/` foram feitas a partir de fotos do Wikimedia Commo
 
 | Carro | Na foto | Foto original | Autor | Licença | Outras alterações |
 | --- | --- | --- | --- | --- | --- |
-| Porsche 911 Carrera 4S | 911 Carrera S 2023 | [Porsche 911 Carrera S (992, 2023) (54719517951)](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_%28992,_2023%29_%2854719517951%29.jpg) | Charles from Port Chester, New York | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | placa coberta e sombra do chão removida |
+| Porsche 911 Carrera 4S | 911 Carrera 4 GTS 2022 | [2022 Porsche 911 992 Carrera 4 GTS](https://commons.wikimedia.org/wiki/File:2022_Porsche_911_992_Carrera_4_GTS.jpg) | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
 | BMW M4 Competition | — | [BMW M4 Competition Coupē (G82) front](https://commons.wikimedia.org/wiki/File:BMW_M4_Competition_Coup%C4%93_%28G82%29_front.jpg) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | — |
 | Mercedes-Benz S 65 AMG Coupé | S 63 AMG Coupé 2015 | [2015 Mercedes-Benz S63 AMG Coupe Automatic 5.5 Front](https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_S63_AMG_Coupe_Automatic_5.5_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | etiqueta de preço coberta |
 | Range Rover Sport | ano 2023 | [2023 Range Rover Sport 1](https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Sport_1.jpg) | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | placa coberta |
